@@ -9,7 +9,7 @@ interface Props {
   title?: string;
   description?: string;
   lang?: 'es' | 'en';
-  /** Share-preview image (path under public/), 16:10 covers work fine on LinkedIn/WhatsApp. */
+  /** Share-preview image (path under public/). Default: the portfolio card (1200×630); case pages pass their 1600×1000 cover. */
   image?: string;
 }
 
@@ -17,11 +17,12 @@ const {
   title = 'Juan Romero — Product Design',
   description = 'Product designer entre UX, tecnología y negocio. Detecto qué falla en la experiencia, lo diseño, lo construyo con IA y lo alineo con los objetivos del negocio.',
   lang = 'es',
-  image = '/covers/intrabuddy.jpg',
+  image = '/og.png',
 } = Astro.props;
 
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const ogImage = new URL(image, Astro.site);
+const [ogW, ogH] = image === '/og.png' ? [1200, 630] : [1600, 1000];
 ---
 
 <!doctype html>
@@ -40,8 +41,8 @@ const ogImage = new URL(image, Astro.site);
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={ogImage} />
-    <meta property="og:image:width" content="1600" />
-    <meta property="og:image:height" content="1000" />
+    <meta property="og:image:width" content={ogW} />
+    <meta property="og:image:height" content={ogH} />
     <meta name="twitter:card" content="summary_large_image" />
     <script is:inline>
       // --sbw = vertical scrollbar width. Full-bleed bands use 100vw, which includes it;
