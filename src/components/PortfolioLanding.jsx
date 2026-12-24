@@ -29,7 +29,7 @@ const COPY = {
     workTitle: 'My Work',
     workIntro: 'Casos seleccionados. Cada proyecto documenta problema, proceso y resultado con métricas verificadas.',
     aboutTitle: 'Juan Romero',
-    aboutRole: 'Product Designer · UX/UI · AI · Business',
+    aboutRole: 'Product Designer & AI Builder · UX/UI · Business',
     aboutBio: [
       'Soy product designer y trabajo donde se cruzan experiencia, tecnología y negocio. Tengo olfato para detectar dónde se rompe la experiencia de alguien —en una app, una web, una herramienta interna o un objeto físico— y llevo la solución de la idea a algo que funciona.',
       'Uso la IA como parte de mi forma de trabajar: para idear, prototipar y construir más rápido. No como adorno.'
@@ -43,8 +43,8 @@ const COPY = {
     ],
     expLabel: 'EXPERIENCIA',
     exp: [
-      { company: 'Telefónica Tech (Novanotio)', role: 'UX Product Manager', current: true, bullets: ['Diseño UX/UI de dashboards y PPTs.', 'Planificación de proyectos en sectores IoT, IA, robótica, cyber e innovación.', 'Market research.'], period: 'JUL 2026 — PRESENT', location: 'MADRID, ES' },
-      { company: 'ING Spain & Portugal', role: 'Product Designer & AI Implementator', bullets: ['Diseño UX/UI de la Intranet del banco.', 'Product Owner, comunicación y colaboración con stakeholders.', 'Implementación de agentes IA.'], period: 'JUL 2025 — JUL 2026', location: 'MADRID, ES' },
+      { company: 'Telefónica Tech (Novanotio)', role: 'Product Manager · UX & IA', current: true, bullets: ['Diseño y construcción de agentes de IA para equipos comerciales en soberanía digital.', 'Market research y detección de oportunidades en IA, IoT, cloud, ciberseguridad y robótica.', 'Diseño UX/UI de dashboards y materiales ejecutivos.'], period: 'JUL 2026 — PRESENT', location: 'MADRID, ES' },
+      { company: 'ING Spain & Portugal', role: 'Product Designer & AI Implementation', bullets: ['Diseño UX/UI de la Intranet del banco.', 'Product Owner, comunicación y colaboración con stakeholders.', 'Intrabuddy: agente de IA en Copilot Studio (−60 % de tiempo de búsqueda en el piloto).'], period: 'JUL 2025 — JUL 2026', location: 'MADRID, ES' },
       { company: 'Freelance', role: 'UX/UI & Service Design', bullets: ['Piscilona S.L. (ene – mar 2025): diseño UX/UI de un presupuestador automático.', 'Diseño de proceso End-To-End.', 'Diseño de ficha técnica física.'], period: 'JUL 2024 — JUN 2025', location: 'MADRID, ES' }
     ],
     contactTitle: 'Contact',
@@ -64,7 +64,7 @@ const COPY = {
     workTitle: 'My Work',
     workIntro: 'Selected cases. Each project documents problem, process and outcome with verified metrics.',
     aboutTitle: 'Juan Romero',
-    aboutRole: 'Product Designer · UX/UI · AI · Business',
+    aboutRole: 'Product Designer & AI Builder · UX/UI · Business',
     aboutBio: [
       'I’m a product designer working where experience, technology and business meet. I have a nose for where someone’s experience breaks —in an app, a website, an internal tool or a physical object— and I take the fix from idea to something that works.',
       'AI is part of how I work: to ideate, prototype and build faster. Not as decoration.'
@@ -78,8 +78,8 @@ const COPY = {
     ],
     expLabel: 'EXPERIENCE',
     exp: [
-      { company: 'Telefónica Tech (Novanotio)', role: 'UX Product Manager', current: true, bullets: ['UX/UI design of dashboards and PPTs.', 'Project planning across IoT, AI, robotics, cyber and innovation.', 'Market research.'], period: 'JUL 2026 — PRESENT', location: 'MADRID, ES' },
-      { company: 'ING Spain & Portugal', role: 'Product Designer & AI Implementator', bullets: ['UX/UI design of the bank intranet.', 'Product Owner, stakeholder communication and collaboration.', 'AI agent implementation.'], period: 'JUL 2025 — JUL 2026', location: 'MADRID, ES' },
+      { company: 'Telefónica Tech (Novanotio)', role: 'Product Manager · UX & AI', current: true, bullets: ['Designing and building AI agents for sales teams in the digital sovereignty space.', 'Market research and opportunity scouting across AI, IoT, cloud, cybersecurity and robotics.', 'UX/UI design of dashboards and executive materials.'], period: 'JUL 2026 — PRESENT', location: 'MADRID, ES' },
+      { company: 'ING Spain & Portugal', role: 'Product Designer & AI Implementation', bullets: ['UX/UI design of the bank intranet.', 'Product Owner, stakeholder communication and collaboration.', 'Intrabuddy: AI agent in Copilot Studio (−60% search time in the pilot).'], period: 'JUL 2025 — JUL 2026', location: 'MADRID, ES' },
       { company: 'Freelance', role: 'UX/UI & Service Design', bullets: ['Piscilona S.L. (Jan – Mar 2025): UX/UI design of an automatic quoting tool.', 'End-To-End process design.', 'Physical spec sheet design.'], period: 'JUL 2024 — JUN 2025', location: 'MADRID, ES' }
     ],
     contactTitle: 'Contact',
